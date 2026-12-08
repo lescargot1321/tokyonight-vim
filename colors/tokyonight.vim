@@ -45,12 +45,12 @@ if s:configuration.style ==# 'night'
         \ 'bg_blue':    ['#7da6ff',   '110',  'Blue'],
         \ 'diff_blue':  ['#3e5380',   '17',   'DarkBlue'],
         \ 'fg':         ['#a9b1d6',   '250',  'White'],
-        \ 'red':        ['#F7768E',   '203',  'Red'],
-        \ 'orange':     ['#FF9E64',   '215',  'Orange'],
-        \ 'yellow':     ['#E0AF68',   '179',  'Yellow'],
+        \ 'red':        ['#F76565',   '203',  'Red'],
+        \ 'orange':     ['#F47D37',   '215',  'Orange'],
+        \ 'yellow':     ['#E0BA82',   '179',  'Yellow'],
         \ 'green':      ['#9ECE6A',   '107',  'Green'],
-        \ 'blue':       ['#7AA2F7',   '110',  'Blue'],
-        \ 'purple':     ['#ad8ee6',   '176',  'Magenta'],
+        \ 'blue':       ['#617CF7',   '110',  'Blue'],
+        \ 'purple':     ['#E774DA',   '176',  'Magenta'],
         \ 'grey':       ['#444B6A',   '246',  'LightGrey'],
         \ 'none':       ['NONE',      'NONE', 'NONE']
         \ }
